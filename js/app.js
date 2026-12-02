@@ -18,7 +18,7 @@ export const PRESETS = Object.freeze([
     label: 'Tram 7 · Ottikerstrasse',
     stopName: 'Zürich, Ottikerstrasse',
     lines: ['7'],
-    direction: 'Wollishofen',
+    direction: 'Wollishof',  // Matches "Wollishoferplatz" and "Wollishofen".
     mode: 'tram',  // Colors the line badge on the tab.
     defaultFromHour: 0,  // Before noon: first tram of the morning commute.
   },
