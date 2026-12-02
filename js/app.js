@@ -15,19 +15,19 @@ import * as ojp from './ojp.js';
 export const PRESETS = Object.freeze([
   {
     id: 'morning',
-    label: 'Tram 4 · Wetlistrasse',
-    stopName: 'Zürich, Wetlistrasse',
-    lines: ['4'],
-    direction: 'Bahnhof',
+    label: 'Tram 7 · Ottikerstrasse',
+    stopName: 'Zürich, Ottikerstrasse',
+    lines: ['7'],
+    direction: 'Wollishofen',
     mode: 'tram',  // Colors the line badge on the tab.
     defaultFromHour: 0,  // Before noon: first tram of the morning commute.
   },
   {
     id: 'evening',
-    label: 'Tram 8 · Bahnhof Enge',
+    label: 'Tram 7 · Bahnhof Enge',
     stopName: 'Zürich, Bahnhof Enge',
-    lines: ['8'],
-    direction: 'Kirche Fluntern',
+    lines: ['7'],
+    direction: 'Stettbach',  // Northbound, via Ottikerstrasse.
     mode: 'tram',
     defaultFromHour: 12,  // After noon: first tram of the evening commute.
     weekdaysOnly: true,  // Weekends: the morning board stays the default.
